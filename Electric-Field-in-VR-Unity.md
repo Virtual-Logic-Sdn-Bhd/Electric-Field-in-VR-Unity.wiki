@@ -1,3 +1,4 @@
+## Project Description
 The repository aims to create a project that demonstrates Coulomb's Law in a VR environment using the formula and mathematics calculation. The project is visualized as a VR environment in which the user can interact with the point charges in the space. 
 
 Two point charges will be implemented in this project.
