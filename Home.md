@@ -15,7 +15,7 @@ E = k*(q/r^2)
 
 where k = Coulomb's constant, q = charge on the object, r = distance between the charged object and the other object in the field.
 
-
+***
 ## Objective
 
 The objectives of this project are as follows:
