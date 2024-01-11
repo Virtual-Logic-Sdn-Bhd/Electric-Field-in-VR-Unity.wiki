@@ -1,4 +1,4 @@
-## Version Control in Unity for New Project
+## Setup for New Project
 
 1. Create a new project in Unity.
 
@@ -13,7 +13,8 @@
 ![](https://github.com/Virtual-Logic-Sdn-Bhd/Electric-Field-in-VR-Unity/blob/main/image/2.png?raw=true)
 
 ***
-## Version Control in Unity for Existing Project
+## Setup for Existing Project
+
 1. Open your existing project.
 2. Go to Window > Package Manager > Packages: Unity Registry. Make sure to have the ‘Version Control’ installed on your project.
 3. Open Unity Version Control window by going to Window > Unity Version Control. 
@@ -21,7 +22,15 @@
 
 ![](https://github.com/Virtual-Logic-Sdn-Bhd/Electric-Field-in-VR-Unity/blob/main/image/8.png)
 
+***
+## How to Open Project from Version Control
 
+1. Open Unity Hub
+2. Click Add > Add remote project.
+
+![](https://github.com/Virtual-Logic-Sdn-Bhd/Electric-Field-in-VR-Unity/blob/main/image/9.png)
+
+3. Choose the project you want to load to your local PC.
 
 ***
 ## Best Practice for Collaborative Project with Teammate
