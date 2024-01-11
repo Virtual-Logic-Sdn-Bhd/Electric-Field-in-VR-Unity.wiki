@@ -1,4 +1,3 @@
-***
 ## Setup for New Project
 
 1. Create a new project in Unity.
