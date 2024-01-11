@@ -13,6 +13,17 @@
 ![](https://github.com/Virtual-Logic-Sdn-Bhd/Electric-Field-in-VR-Unity/blob/main/image/2.png?raw=true)
 
 ***
+## Version Control in Unity for Existing Project
+1. Open your existing project.
+2. Go to Window > Package Manager > Packages: Unity Registry. Make sure to have the ‘Version Control’ installed on your project.
+3. Open Unity Version Control window by going to Window > Unity Version Control. 
+4. Click 'Create workspace', fill in the details and create accordingly.
+
+![](https://github.com/Virtual-Logic-Sdn-Bhd/Electric-Field-in-VR-Unity/blob/main/image/8.png)
+
+
+
+***
 ## Best Practice for Collaborative Project with Teammate
 
 1. The main project is called the main branch.
