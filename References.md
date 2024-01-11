@@ -3,6 +3,7 @@
 2. Type in 'Electric Field VR'.
 3. Find the projects that used Unity to create the project.
 
+***
 ## List of References
 1. https://github.com/wilbertonunez/ElectrostaticsVR
 2. https://github.com/valterschutz/maxwell-pool-vr
