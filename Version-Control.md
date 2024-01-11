@@ -1,3 +1,4 @@
+***
 ## Setup for New Project
 
 1. Create a new project in Unity.
@@ -30,7 +31,9 @@
 
 ![](https://github.com/Virtual-Logic-Sdn-Bhd/Electric-Field-in-VR-Unity/blob/main/image/9.png)
 
-3. Choose the project you want to load to your local PC.
+3. Choose the project you want to install on your local PC and choose your location for the project on your local PC.
+
+4. You may open and use the project as usual after having the project installed on your local PC.
 
 ***
 ## Best Practice for Collaborative Project with Teammate
