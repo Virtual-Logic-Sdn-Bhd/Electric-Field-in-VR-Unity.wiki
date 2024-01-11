@@ -1,8 +1,8 @@
-## Version Control in Unity
+## Version Control in Unity for New Project
 
 1. Create a new project in Unity.
 
-2. Check the ‘Connect to Unity Cloud’ and ‘Use Unity Version Control’ boxes. Choose your organisation in the ‘Unity Cloud Organization’ dropdown menu. Choose the location of the project in your local PC in the ‘Location’ text box.
+2. Check the ‘Connect to Unity Cloud’ and ‘Use Unity Version Control’ boxes. Choose your organization in the ‘Unity Cloud Organization’ dropdown menu. Choose the location of the project in your local PC in the ‘Location’ text box.
 
 ![](https://github.com/Virtual-Logic-Sdn-Bhd/Electric-Field-in-VR-Unity/blob/main/image/1.png?raw=true)
 
