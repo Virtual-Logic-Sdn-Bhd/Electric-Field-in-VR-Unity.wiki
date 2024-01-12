@@ -11,10 +11,10 @@
   - [Performance Optimization Tips](https://github.com/Virtual-Logic-Sdn-Bhd/Electric-Field-in-VR-Unity/wiki/Project-Development#performance-optimization-tips)
 
 - [Unity Version Control](https://github.com/Virtual-Logic-Sdn-Bhd/Electric-Field-in-VR-Unity/wiki/Unity-Version-Control)
-  - [Setup for New Project](https://github.com/Virtual-Logic-Sdn-Bhd/Electric-Field-in-VR-Unity/wiki/Version-Control#setup-for-new-project)
-  - [Setup for Existing Project](https://github.com/Virtual-Logic-Sdn-Bhd/Electric-Field-in-VR-Unity/wiki/Version-Control#setup-for-existing-project)
-  - [How to Open Project from Version Control](https://github.com/Virtual-Logic-Sdn-Bhd/Electric-Field-in-VR-Unity/wiki/Version-Control#how-to-open-project-from-version-control)
-  - [Best Practice for Collaborative Project with Teammate](https://github.com/Virtual-Logic-Sdn-Bhd/Electric-Field-in-VR-Unity/wiki/Version-Control#best-practice-for-collaborative-project-with-teammate)
+  - [Setup for New Project](https://github.com/Virtual-Logic-Sdn-Bhd/Electric-Field-in-VR-Unity/wiki/Unity-Version-Control#setup-for-new-project)
+  - [Setup for Existing Project](https://github.com/Virtual-Logic-Sdn-Bhd/Electric-Field-in-VR-Unity/wiki/Unity-Version-Control#setup-for-existing-project)
+  - [How to Open Project from Version Control](https://github.com/Virtual-Logic-Sdn-Bhd/Electric-Field-in-VR-Unity/wiki/Unity-Version-Control#how-to-open-project-from-version-control)
+  - [Best Practice for Collaborative Project with Teammate](https://github.com/Virtual-Logic-Sdn-Bhd/Electric-Field-in-VR-Unity/wiki/Unity-Version-Control#best-practice-for-collaborative-project-with-teammate)
 
 - [References](https://github.com/Virtual-Logic-Sdn-Bhd/Electric-Field-in-VR-Unity/wiki/References)
   - [How to Find Resources in Github](https://github.com/Virtual-Logic-Sdn-Bhd/Electric-Field-in-VR-Unity/wiki/References#how-to-find-resources-for-this-project-in-github)
