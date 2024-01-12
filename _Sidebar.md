@@ -10,7 +10,7 @@
     - [ArrowComponent.cs](https://github.com/Virtual-Logic-Sdn-Bhd/Electric-Field-in-VR-Unity/wiki/Project-Development#arrowcomponentcs)
   - [Performance Optimization Tips](https://github.com/Virtual-Logic-Sdn-Bhd/Electric-Field-in-VR-Unity/wiki/Project-Development#performance-optimization-tips)
 
-- [Unity Version Control](https://github.com/Virtual-Logic-Sdn-Bhd/Electric-Field-in-VR-Unity/wiki/Version-Control)
+- [Unity Version Control](https://github.com/Virtual-Logic-Sdn-Bhd/Electric-Field-in-VR-Unity/wiki/Unity-Version-Control)
   - [Setup for New Project](https://github.com/Virtual-Logic-Sdn-Bhd/Electric-Field-in-VR-Unity/wiki/Version-Control#setup-for-new-project)
   - [Setup for Existing Project](https://github.com/Virtual-Logic-Sdn-Bhd/Electric-Field-in-VR-Unity/wiki/Version-Control#setup-for-existing-project)
   - [How to Open Project from Version Control](https://github.com/Virtual-Logic-Sdn-Bhd/Electric-Field-in-VR-Unity/wiki/Version-Control#how-to-open-project-from-version-control)
