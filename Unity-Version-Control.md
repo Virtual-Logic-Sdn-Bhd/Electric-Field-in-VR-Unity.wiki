@@ -43,11 +43,11 @@
 
 2. If you are working with your teammate on the same project, it is best to create a child branch for each of the teammates. For example, if there are 3 teammates, create 3 child branches for each teammate to work on separately. Creating a child branch means whatever files that exist in the main branch will exist in the child branch.
 
-Reasons:
-
-- Each teammate can undo/redo their work separately without affecting other teammates' progress.
-- The error in individual progress won’t affect the main branch (main workspace). 
-- This can reduce the probability of getting more and more errors when working on different parts of the projects individually.
+> [!NOTE] 
+> Reasons:
+> - Each teammate can undo/redo their work separately without affecting other teammates' progress.
+> - The error in individual progress won’t affect the main branch (main workspace). 
+> - This can reduce the probability of getting more and more errors when working on different parts of the projects individually.
 
 3. To create a child branch from the main branch, right-click on the /main. Select ‘Create child branch’.
 
