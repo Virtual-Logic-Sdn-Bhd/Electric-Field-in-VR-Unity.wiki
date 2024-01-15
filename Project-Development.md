@@ -222,6 +222,6 @@ This script will store the value of the electric field in each axis of the arrow
     public double fieldStrength;
  
 ***
-## Performance Optimization Tips
-1. If the FPS of your project is low, remove the `Debug.Log` from your scripts.
-2. Avoid repeating the same lines of code, it is not a good practice in programming.
+> [!TIP]
+> 1. If the FPS of your project is low, remove the `Debug.Log` from your scripts.
+> 2. Avoid repeating the same lines of code, it is not a good practice in programming.
