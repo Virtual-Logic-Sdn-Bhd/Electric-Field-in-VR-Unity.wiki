@@ -5,6 +5,7 @@
 4. https://youtu.be/HrMNcW8Fh9E?si=bUEvWZzxSSOS3J5v
 5. https://youtu.be/RZxyjv8YF3k?si=t4ISUx1WM85W5Mix
 6. https://www.youtube.com/watch?v=myYWNZC-AnA
+7. https://www.youtube.com/watch?v=WsQPN_mpy6o
 
 > [!NOTE]
 > How to Find Resources for This Project in GitHub
