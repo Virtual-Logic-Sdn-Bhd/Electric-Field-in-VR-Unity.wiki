@@ -2,8 +2,8 @@
 The repository aims to create a project that demonstrates Coulomb's Law in a VR environment using the formula and mathematics calculation. The project is visualized as a VR environment in which the user can interact with the point charges in the space. 
 
 Two point charges will be implemented in this project.
-1. Proton - positively charged particle
-2. Electron - negatively charged particle 
+1. Positively charged particle
+2. Negatively charged particle 
 
 By the law of physics, likely charges will repel against each other, and opposite charges will attract towards each other. Any charged object will have an electric field around it and an interaction will occur if another charged object is in the field. The electric field lines generally point towards negative charges and away from positive charges.
 
