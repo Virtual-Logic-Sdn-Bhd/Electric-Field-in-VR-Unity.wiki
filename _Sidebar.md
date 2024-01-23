@@ -2,7 +2,7 @@
   - [Introduction](https://github.com/Virtual-Logic-Sdn-Bhd/Electric-Field-in-VR-Unity/wiki#introduction)
   - [Objective](https://github.com/Virtual-Logic-Sdn-Bhd/Electric-Field-in-VR-Unity/wiki#objective)
 
-- [Project Development](https://github.com/Virtual-Logic-Sdn-Bhd/Electric-Field-in-VR-Unity/wiki/Project-Development)
+- [Project Development - Coulomb's Law Implementation](https://github.com/Virtual-Logic-Sdn-Bhd/Electric-Field-in-VR-Unity/wiki/Project-Development)
   - [Project Setup](https://github.com/Virtual-Logic-Sdn-Bhd/Electric-Field-in-VR-Unity/wiki/Project-Development#project-setup)
   - [Scripts](https://github.com/Virtual-Logic-Sdn-Bhd/Electric-Field-in-VR-Unity/wiki/Project-Development#scripts)
     - [ChargedParticle.cs](https://github.com/Virtual-Logic-Sdn-Bhd/Electric-Field-in-VR-Unity/wiki/Project-Development#chargedparticlecs)
