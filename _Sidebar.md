@@ -3,11 +3,11 @@
   - [Objective](https://github.com/Virtual-Logic-Sdn-Bhd/Electric-Field-in-VR-Unity/wiki#objective)
 
 - [Project Development - Coulomb's Law Implementation](https://github.com/Virtual-Logic-Sdn-Bhd/Electric-Field-in-VR-Unity/wiki/Project-Development-%E2%80%90-Coulomb's-Law-Implementation)
-  - [Project Setup](https://github.com/Virtual-Logic-Sdn-Bhd/Electric-Field-in-VR-Unity/wiki/Project-Development#project-setup)
-  - [Scripts](https://github.com/Virtual-Logic-Sdn-Bhd/Electric-Field-in-VR-Unity/wiki/Project-Development#scripts)
-    - [ChargedParticle.cs](https://github.com/Virtual-Logic-Sdn-Bhd/Electric-Field-in-VR-Unity/wiki/Project-Development#chargedparticlecs)
-    - [ElectricFieldCreator.cs](https://github.com/Virtual-Logic-Sdn-Bhd/Electric-Field-in-VR-Unity/wiki/Project-Development#electricfieldcreatorcs)
-    - [ArrowComponent.cs](https://github.com/Virtual-Logic-Sdn-Bhd/Electric-Field-in-VR-Unity/wiki/Project-Development#arrowcomponentcs)
+  - [Project Setup](https://github.com/Virtual-Logic-Sdn-Bhd/Electric-Field-in-VR-Unity/wiki/Project-Development-%E2%80%90-Coulomb's-Law-Implementation#project-setup)
+  - [Scripts](https://github.com/Virtual-Logic-Sdn-Bhd/Electric-Field-in-VR-Unity/wiki/Project-Development-%E2%80%90-Coulomb's-Law-Implementation#scripts)
+    - [ChargedParticle.cs](https://github.com/Virtual-Logic-Sdn-Bhd/Electric-Field-in-VR-Unity/wiki/Project-Development-%E2%80%90-Coulomb's-Law-Implementation#chargedparticlecs)
+    - [ElectricFieldCreator.cs](https://github.com/Virtual-Logic-Sdn-Bhd/Electric-Field-in-VR-Unity/wiki/Project-Development-%E2%80%90-Coulomb's-Law-Implementation#electricfieldcreatorcs)
+    - [ArrowComponent.cs](https://github.com/Virtual-Logic-Sdn-Bhd/Electric-Field-in-VR-Unity/wiki/Project-Development-%E2%80%90-Coulomb's-Law-Implementation#arrowcomponentcs)
 
 - [Project Development - VR Interaction Implementation](https://github.com/Virtual-Logic-Sdn-Bhd/Electric-Field-in-VR-Unity/wiki/Project-Development-%E2%80%90-VR-Interaction-Implementation)
   - [VR Interaction Setup](https://github.com/Virtual-Logic-Sdn-Bhd/Electric-Field-in-VR-Unity/wiki/Project-Development-%E2%80%90-VR-Interaction-Implementation#vr-interaction-setup)
