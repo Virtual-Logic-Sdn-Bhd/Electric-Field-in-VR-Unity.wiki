@@ -21,3 +21,17 @@ where k = Coulomb's constant, q = charge on the object, r = distance between the
 The objectives of this project are as follows:
 1. To demonstrate the electric field of dipole between charges in a VR environment.
 2. To simulate the interaction between the charged particles.
+
+## Result
+
+### Scene
+![](https://github.com/Virtual-Logic-Sdn-Bhd/Electric-Field-in-VR-Unity/blob/main/image/11.PNG)
+
+### Ray interaction with object
+![](https://github.com/Virtual-Logic-Sdn-Bhd/Electric-Field-in-VR-Unity/blob/main/image/12.PNG)
+
+### Ray interaction with UI
+![](https://github.com/Virtual-Logic-Sdn-Bhd/Electric-Field-in-VR-Unity/blob/main/image/13.PNG)
+
+### Teleportation
+![](https://github.com/Virtual-Logic-Sdn-Bhd/Electric-Field-in-VR-Unity/blob/main/image/14.PNG)
