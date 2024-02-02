@@ -22,6 +22,7 @@ The objectives of this project are as follows:
 1. To demonstrate the electric field of dipole between charges in a VR environment.
 2. To simulate the interaction between the charged particles.
 
+***
 ## Result
 
 ### Scene
