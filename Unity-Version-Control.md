@@ -70,3 +70,4 @@
 > 
 > 1. [Unity Version Control](https://youtu.be/GEOqwtzmeP0?si=E-HtwTNLhBUrIGYs)
 > 2. [How to use Plastic SCM with Unity](https://youtu.be/-oVnbRzrmhg?si=kPHPt14-9E-LfDQW)
+> 3. [Branch and Merge](https://youtu.be/F5jQD9M2tno?si=_docOaDgw-5IRxu-)
