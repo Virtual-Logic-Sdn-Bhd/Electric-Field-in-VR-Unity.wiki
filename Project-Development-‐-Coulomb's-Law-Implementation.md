@@ -225,3 +225,4 @@ This script will store the value of the electric field in each axis of the arrow
 > [!TIP]
 > 1. If the FPS of your project is low, remove the `Debug.Log` from your scripts.
 > 2. Avoid repeating the same lines of code, it is not a good practice in programming.
+> 3. Learn about [Unity Profiler](https://youtu.be/GYiZ5Pt6pAM?si=bXXAdSiTygV719v_) to identify issues when facing low FPS.
