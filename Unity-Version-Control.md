@@ -64,3 +64,9 @@
 6. You may check your current workspace by looking at the directory at the bottom of the Unity Version Control window. Using the figure below as an example, my workspace now is in the child branch named ‘ElectricFieldCalculation’ which is created from the ‘main’ branch. 
 
 ![](https://github.com/Virtual-Logic-Sdn-Bhd/Electric-Field-in-VR-Unity/blob/main/image/7.png?raw=true)
+
+> [!NOTE]
+> Find out more about version control in the following links:
+> 
+> 1. [Unity Version Control](https://youtu.be/GEOqwtzmeP0?si=E-HtwTNLhBUrIGYs)
+> 2. [How to use Plastic SCM with Unity](https://youtu.be/-oVnbRzrmhg?si=kPHPt14-9E-LfDQW)
