@@ -20,4 +20,3 @@
   - [Best Practice for Collaborative Project with Teammate](https://github.com/Virtual-Logic-Sdn-Bhd/Electric-Field-in-VR-Unity/wiki/Unity-Version-Control#best-practice-for-collaborative-project-with-teammate)
 
 - [References](https://github.com/Virtual-Logic-Sdn-Bhd/Electric-Field-in-VR-Unity/wiki/References)
-  - [List of References](https://github.com/Virtual-Logic-Sdn-Bhd/Electric-Field-in-VR-Unity/wiki/References#list-of-references)
